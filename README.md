@@ -57,14 +57,6 @@ A player wins by placing three identical symbols in:
 * Online multiplayer support
 * Game statistics tracking
 
-## 📸 Screenshot
-
-Add a screenshot of your game here after uploading the image to GitHub.
-
-```markdown
-![Game Screenshot](screenshot.png)
-```
-
 ## 📜 License
 
 This project is open-source and available for learning, modification, and personal use.
